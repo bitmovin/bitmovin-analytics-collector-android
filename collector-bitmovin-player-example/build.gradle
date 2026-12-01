@@ -71,7 +71,7 @@ dependencies {
 
     // dependencies for chromecast
     implementation "com.google.android.gms:play-services-cast-framework:19.0.0" //only needed if Chromecast is used
-    implementation 'androidx.mediarouter:mediarouter:1.0.0'  //only needed if Chromecast is used
+    implementation 'androidx.mediarouter:mediarouter:1.9.0'  //only needed if Chromecast is used
 
     // dependencies for ads and Chromecast
     implementation 'androidx.legacy:legacy-support-v4:1.0.0'
